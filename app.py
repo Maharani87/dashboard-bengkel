@@ -16,11 +16,18 @@ st.markdown(
     """
     <style>
     div[data-testid="stMetric"] {
-        background-color: #FFF0F5; /* Pink lembut */
-        border: 1.5px solid #FFB6C1; /* Garis tepi pink */
-        padding: 15px 20px;
+        background-color: #FFF0F5;
+        border: 1.5px solid #FFB6C1;
+        padding: 12px 10px;
         border-radius: 12px;
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    div[data-testid="stMetricValue"] > div {
+        font-size: 1.15rem !important;
+        white-space: nowrap;
+    }
+    div[data-testid="stMetricLabel"] > div {
+        font-size: 0.85rem !important;
     }
     </style>
     """,
