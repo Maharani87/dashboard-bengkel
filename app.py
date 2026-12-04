@@ -136,7 +136,7 @@ gaji_f = df_gaji_montir[(df_gaji_montir["tanggal"].dt.date >= tgl_awal) & (df_ga
 date <= tgl_akhir)]
 
 # 7. Judul Utama Dasbor
-st.markdown("## 🔧 Dasbor Kinerja Operasional & Keuangan 🔧 ")
+st.markdown("## 🔧 Dasbor Kinerja Operasional & Keuangan")
 st.markdown(
     f"**Bengkel Terus Jaya Motor** · Periode: **{tgl_awal.strftime('%d/%m/%Y')}** s.d. **{tgl_akhir.strftime('%d/%m/%Y')}** · "
     f"Filter Aktif: `{pilihan_kategori}` → `{pilihan_item}`"
