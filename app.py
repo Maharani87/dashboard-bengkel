@@ -12,6 +12,20 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+st.markdown(
+    """
+    <style>
+    div[data-testid="stMetric"] {
+        background-color: #FFF0F5; /* Pink lembut */
+        border: 1.5px solid #FFB6C1; /* Garis tepi pink */
+        padding: 15px 20px;
+        border-radius: 12px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 # 2. CSS Kustom: Nuansa Pastel Cerah & Batas Kotak (Card Style ala Data Studio)
 st.markdown("""
