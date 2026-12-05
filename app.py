@@ -245,7 +245,7 @@ with b1_kanan:
                 orientation="h",
                 text="jumlah",
                 color="jumlah",
-                color_continuous_scale=["#BDE0FE", "#A0C4FF", "#729CEB"]
+                color_continuous_scale=["#2E8B57", "#A0C4FF", "#729CEB"]
             )
             fig2.update_traces(texttemplate="%{text} unit", textposition="outside", cliponaxis=False)
             fig2.update_layout(
@@ -330,7 +330,7 @@ with b2_kanan:
                 y="jumlah_transaksi",
                 text="jumlah_transaksi",
                 color="jumlah_transaksi",
-                color_continuous_scale=["#E0C3FC", "#BDB2FF", "#9D8DF1"]
+                color_continuous_scale=["#66BB6A", "#4CAF50", "#C8E6C9"]
             )
             fig4.update_traces(texttemplate="%{text:,} nota", textposition="outside", cliponaxis=False)
             fig4.update_layout(
@@ -411,7 +411,7 @@ with b3_kanan:
                 y="jumlah_transaksi",
                 markers=True
             )
-            fig6.update_traces(line=dict(color="#FF9F1C", width=3), marker=dict(size=7, color="#FF758F"))
+            fig6.update_traces(line=dict(color="#4CAF50", width=3), marker=dict(size=7, color="#FF758F"))
             fig6.update_layout(
                 height=350,
                 margin=dict(l=10, r=10, t=10, b=10),
