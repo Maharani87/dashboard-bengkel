@@ -293,7 +293,7 @@ with b2_kiri:
             values="Jumlah",
             hole=0.5,
             color="Status",
-            color_discrete_map={"Kritis (Pesan Ulang)": "#FF8FA3", "Stok Aman": "#A8E6CF"}
+            color_discrete_map={"Kritis (Pesan Ulang)": "#FF8FA3", "Stok Aman": "#66BB6A"}
         )
         fig3.update_traces(textinfo="percent+label", textposition="inside")
         fig3.update_layout(
@@ -330,7 +330,7 @@ with b2_kanan:
                 y="jumlah_transaksi",
                 text="jumlah_transaksi",
                 color="jumlah_transaksi",
-                color_continuous_scale=["#66BB6A", "#4CAF50","#388E3C"]
+                color_continuous_scale=["#4CAF50","#388E3C"]
             )
             fig4.update_traces(texttemplate="%{text:,} nota", textposition="outside", cliponaxis=False)
             fig4.update_layout(
